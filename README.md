@@ -2,7 +2,7 @@
 
 Juego para aprender a detectar falacias, con aspecto de consola portátil. Está basado en un curso breve de lógica y argumentación: «Falacias: cómo fallan los argumentos».
 
-**Jugar:** https://ontoterrorist.github.io/falacia-advance/
+**Jugar:** https://onto-studio.github.io/falacia-advance/
 
 ![El menú del juego, con SILO el robot](captura-menu.png)
 ![Una pregunta de la aventura](captura-juego.png)
